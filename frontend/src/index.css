@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+[data-theme="light"] {
+  background: #ffffff;
+  color: #000;
+}
+
+[data-theme="dark"] {
+  background: #1e1e1e;
+  color: #fff;
+}
+body.light {
+  background-color: #f5f5f5;
+  color: #111;
+  transition: all 0.3s ease;
+}
+
+
+/* Smooth transitions for all */
+* {
+  transition: background 0.3s ease, color 0.3s ease;
+}

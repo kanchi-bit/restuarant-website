@@ -1,0 +1,92 @@
+.admin-reservations {
+  padding: 100x;
+  min-height: 100vh;
+  background: #0b132b;
+  color: white;
+}
+
+.reservation-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.reservation-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  margin: 10px 0;
+}
+
+.status.pending {
+  background: orange;
+}
+
+.status.approved {
+  background: green;
+}
+
+.status.rejected {
+  background: red;
+}
+
+.actions button {
+  margin-right: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.approve { background: #22c55e; }
+.reject { background: #ef4444; }
+.delete { background: #64748b; }
+.admin-filters {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0;
+  align-items: center;
+}
+
+.search-box {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: #fff;
+  font-size: 14px;
+}
+
+.search-box::placeholder {
+  color: #94a3b8;
+}
+
+.status-filter {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #1e293b;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.status-filter option {
+  background: #0f172a;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .admin-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,15 @@
+.orders-page {
+    padding: 40px 0;
+}
+
+.orders-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.orders-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #333;
+}

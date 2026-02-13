@@ -1,0 +1,106 @@
+.admin-dashboard {
+  padding: 30px;
+  background: transparent;
+  margin-top: 80px;
+  min-height: 100vh;
+  color: white;
+  padding-top: 20px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h2 {
+  font-size: 26px;
+  color: #fff;
+}
+
+.logout-btn {
+  background: #ff4d4d;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #ff1a1a;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.count {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.card-btn {
+  display: inline-block;
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+.reservation-card {
+  border-left: 5px solid #4ade80;
+}
+
+.message-card {
+  border-left: 5px solid #60a5fa;
+}
+
+.order-card {
+  border-left: 5px solid #facc15;
+}
+
+.reservation-card .card-btn {
+  background: #4ade80;
+}
+
+.message-card .card-btn {
+  background: #60a5fa;
+}
+
+.order-card .card-btn {
+  background: #facc15;
+}
+
+.loading-text {
+  color: #ccc;
+}
+
+.error-msg {
+  color: #ff4d4d;
+  margin-bottom: 15px;
+}

@@ -1,0 +1,16 @@
+.about-page {
+  padding: 60px 20px;
+  background: #FAF3E0;
+}
+
+.about-header {
+  text-align: center;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+}

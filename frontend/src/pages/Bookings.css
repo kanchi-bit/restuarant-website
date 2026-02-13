@@ -1,0 +1,224 @@
+/* Add to existing Bookings.css */
+
+/* Seats Table */
+.seats-table-container {
+    margin-top: 15px;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    border: 2px solid #e1e5e9;
+}
+
+.seats-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.seats-table th {
+    background: #f8f9fa;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #e1e5e9;
+}
+
+.seats-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #e1e5e9;
+    color: #555;
+}
+
+.seats-table tbody tr:hover {
+    background: rgba(198, 40, 40, 0.05);
+}
+
+.seats-table tbody tr.selected {
+    background: rgba(198, 40, 40, 0.1);
+    border-left: 3px solid #c62828;
+}
+
+.seats-table tbody tr.unavailable {
+    opacity: 0.6;
+    background: #f8f9fa;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-badge.available {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.status-badge.booked {
+    background: #ffebee;
+    color: #d32f2f;
+}
+
+/* Select Seat Button */
+.select-seat-btn {
+    padding: 8px 16px;
+    background: #f8f9fa;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    color: #333;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.select-seat-btn:hover:not(.disabled) {
+    background: #c62828;
+    color: white;
+    border-color: #c62828;
+}
+
+.select-seat-btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.select-seat-btn i {
+    font-size: 12px;
+}
+
+/* Selected Seat Info */
+.selected-seat-info {
+    margin-top: 15px;
+    padding: 15px;
+    background: #e8f5e9;
+    border-radius: 8px;
+    border-left: 4px solid #4caf50;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #2e7d32;
+    font-size: 14px;
+}
+
+.selected-seat-info i {
+    color: #4caf50;
+    font-size: 18px;
+}
+
+.selected-seat-info strong {
+    color: #333;
+}
+
+/* Terms & Conditions */
+.terms-group {
+    margin-top: 20px;
+}
+
+.terms-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.terms-label input[type="checkbox"] {
+    margin-top: 3px;
+    accent-color: #c62828;
+}
+
+.terms-label a {
+    color: #c62828;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terms-label a:hover {
+    text-decoration: underline;
+}
+
+/* Booking Info Section */
+.booking-info h3 {
+    text-align: center;
+    color: #c62828;
+    margin: 50px 0 30px;
+    font-size: 28px;
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    .seats-table-container {
+        font-size: 12px;
+    }
+    
+    .seats-table th,
+    .seats-table td {
+        padding: 10px 8px;
+    }
+    
+    .select-seat-btn {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+    
+    .status-badge {
+        padding: 3px 8px;
+        font-size: 10px;
+    }
+}
+
+/* Dark Mode Support for Table */
+@media (prefers-color-scheme: dark) {
+    .seats-table-container {
+        background: #2a2a2a;
+        border-color: #404040;
+    }
+    
+    .seats-table th {
+        background: #333;
+        color: #ffffff;
+        border-bottom-color: #404040;
+    }
+    
+    .seats-table td {
+        color: #e0e0e0;
+        border-bottom-color: #404040;
+    }
+    
+    .seats-table tbody tr:hover {
+        background: rgba(255, 82, 82, 0.1);
+    }
+    
+    .seats-table tbody tr.selected {
+        background: rgba(255, 82, 82, 0.15);
+        border-left-color: #ff5252;
+    }
+    
+    .seats-table tbody tr.unavailable {
+        background: #333;
+    }
+    
+    .select-seat-btn {
+        background: #333;
+        border-color: #404040;
+        color: #e0e0e0;
+    }
+    
+    .terms-label {
+        color: #b0b0b0;
+    }
+    
+    .selected-seat-info strong {
+        color: #ffffff;
+    }
+}
